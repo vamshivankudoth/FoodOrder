@@ -1,0 +1,31 @@
+body{
+    background-image: url(indexpagebg.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1530px 700px;
+}
+h1{
+    margin-top: 40px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 28px;
+}
+p{
+    text-align: center;
+    color: brown;
+    font-weight: bold;
+    font-size: 20px;
+}
+button{
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 20px;
+}
+#but1{
+    text-decoration: none;
+    background-color: hwb(23 4% 22%);
+    margin-top: 20px;
+    margin-left: 740px;
+}
+
+    

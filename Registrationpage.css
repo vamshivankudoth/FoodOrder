@@ -1,0 +1,43 @@
+body{
+    background-image: url(food.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    border: solid 1px;
+    width: 450px;
+    margin-left: 50px;
+    padding-left: 10px;
+}
+h1{
+    text-align: center;
+    font-size: 23px;
+    color: brown;
+}
+label{
+    font-size: 23px;
+    font-weight: bold;
+    color: hwb(22 4% 34%);
+}
+input{
+    height: 30px;
+    width: 300px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    background-color: hwb(129 25% 19%);
+    border-radius: 20px;
+    color: azure;
+    font-size: 20px;
+}
+button:hover{
+    background-color: rgb(182, 52, 136);
+}
+p{
+    color: hsl(0, 16%, 6%);
+    font-size: 22px;
+    font-weight: bold;
+}
